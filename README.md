@@ -1,5 +1,9 @@
 # pi-rules
 
+> 이 레포의 코드는 AI로 생성했으며, 사람이 코드를 검토하지 않았습니다.
+
+![AI generated, not reviewed by a human](https://img.shields.io/badge/AI%20generated-not%20reviewed%20by%20a%20human-orange)
+
 [Pi](https://github.com/earendil-works/pi)에서 Claude Code의 룰 폴더를 함께 쓰기 위한 확장입니다.
 
 Pi 공식 예제 [`claude-rules.ts`](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/examples/extensions/claude-rules.ts)에 전역 룰 폴더(`~/.claude/rules/`) 지원을 추가했습니다.
@@ -44,3 +48,7 @@ cp claude-rules.ts ~/.pi/agent/extensions/
 - 룰 폴더 안의 심볼릭 링크는 건너뜁니다.
 - 세션 도중 추가한 룰 파일은 `/reload`하거나 새 세션을 열어야 목록에 나옵니다.
 - 홈 폴더에서 Pi를 실행하면 전역 룰이 목록에 두 번 나옵니다.
+
+## 라이선스
+
+[MIT](LICENSE). 원본 예제의 저작권은 Earendil Inc.에 있습니다.
