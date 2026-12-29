@@ -1,0 +1,25 @@
+{
+  "name": "@cardmage/pi-rules",
+  "version": "0.1.0",
+  "description": "Pi extension that lists rules from ~/.claude/rules and .claude/rules in the system prompt",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "claude-rules"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cardmage/pi-rules.git"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./claude-rules.ts"
+    ]
+  }
+}

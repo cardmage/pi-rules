@@ -20,18 +20,20 @@ Pi 공식 예제 [`claude-rules.ts`](https://github.com/earendil-works/pi/blob/m
 ## 설치
 
 ```bash
-gh repo clone cardmage/pi-rules
-cd pi-rules
-
-# 설치하지 않고 시험
-pi -e ./claude-rules.ts
-
-# 전역 설치
-mkdir -p ~/.pi/agent/extensions
-cp claude-rules.ts ~/.pi/agent/extensions/
+pi install git:github.com/cardmage/pi-rules
 ```
 
-한 프로젝트에서만 쓰려면 그 프로젝트의 `.pi/extensions/`에 복사합니다.
+한 프로젝트에서만 쓰려면 `-l`을 붙입니다.
+
+```bash
+pi install -l git:github.com/cardmage/pi-rules
+```
+
+설치하지 않고 시험하려면 `-e`로 실행합니다.
+
+```bash
+pi -e git:github.com/cardmage/pi-rules
+```
 
 룰이 하나라도 있으면 세션을 시작할 때 `Found N rule(s) in ~/.claude/rules/ and .claude/rules/` 알림이 나옵니다.
 
